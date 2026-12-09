@@ -1,0 +1,12 @@
+File content में यह paste करो:
+
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.rent8.com",
+    "sha256_cert_fingerprints": [
+      "acb0a4cafe236128d2ccc1285bdb85a0dd9003d3087905009a9ddd5a800a104d"
+    ]
+  }
+}]
